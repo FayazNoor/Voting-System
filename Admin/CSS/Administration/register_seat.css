@@ -1,0 +1,161 @@
+body{
+    margin:0;
+    padding: 0;
+}
+
+
+.parent_container
+{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+a
+{
+    text-decoration: none;
+    color: white;
+}
+/* #################################### Container 1 ################### */
+.container1
+{
+    width: 20%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.container1 h1,
+.container1 ul
+{
+    padding: 2rem;
+}
+.container1 ul li
+{
+    padding: 0.5rem;
+    font-size: large;
+}
+
+/* ################################################################## Container2 ##################### */
+.container2
+{
+
+    width: 80%;
+    display: flex;
+    
+}
+.container2 .inner_container
+{
+    padding:2rem;
+    width: 100%;
+}
+/* ##################################################### buttons ###################### */
+.container2 .seat_conatainer
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.container2 .seat_conatainer  .seat
+{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.container2 .seat_conatainer  .party
+{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.container2 .seat_conatainer  .candidate
+{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.container2 .seat_conatainer  .seat button,
+.container2 .seat_conatainer  .party button,
+.container2 .seat_conatainer .candidate button
+{
+    width: 13rem;
+    height: 2.5rem;
+    font-size: large;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.container2 .seat_conatainer  .party button,
+.container2 .seat_conatainer .candidate button
+{
+    border: 2px solid black;
+    background-color: white;
+    color: black;
+}
+/* ########################################### form ############################## */
+
+.inner_container .form
+{
+    width: 100%;
+    height: 20rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10rem;
+}
+.inner_container .form .input
+{
+    width: 50%;
+    height: 100%;
+    padding: 2rem;
+    padding-right: 4rem;
+    background-color: black;
+    padding-right: 1.6rem;
+    color: white;
+}
+.inner_container .form .input input
+{
+    width: 94%;
+    height: 0.5rem;
+    padding: 1rem;
+}
+.inner_container .form .input select
+{
+    width: 100%;
+    /* height: 1rem; */
+    padding: 0.7rem;
+}
+
+.inner_container .form .input label
+{
+    font-size: 20px;
+}
+
+.inner_container .form .input .input_container1,
+.inner_container .form .input .input_container2,
+.inner_container .form .input .input_container3,
+.inner_container .form .input .input_container4
+{
+    padding-bottom:1rem;
+}
+.inner_container .form .input .input_container4 button
+{
+    width: 5rem;
+    height: 2rem;
+    border: none;
+    font-size:15px;
+    cursor: pointer;
+    
+}
+
+.inner_container .form .input .input_container4
+{
+    display: flex;
+    justify-content: center;
+}
+/* ########################################### Sign Out #################### */
+.sign_out
+{
+    margin-top: 20rem;
+    font-size: medium;
+
+}
+

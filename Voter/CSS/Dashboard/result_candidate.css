@@ -1,0 +1,146 @@
+body{
+    margin:0;
+    padding: 0;
+}
+
+
+.parent_container
+{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+a
+{
+    text-decoration: none;
+    color: white;
+}
+/* #################################### Container 1 ################### */
+.container1
+{
+    width: 20%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.container1 h1,
+.container1 ul
+{
+    padding: 2rem;
+}
+.container1 ul li
+{
+    padding: 0.5rem;
+    font-size: large;
+}
+
+/* ################################################################## Container2 ##################### */
+.container2
+{
+
+    width: 80%;
+    display: flex;
+    
+}
+.container2 .inner_container
+{
+    padding:2rem;
+    width: 100%;
+}
+/* ##################################################### buttons ###################### */
+.container2 .candidate_party
+{
+    width: 100%;
+    display: flex;
+}
+.container2 .candidate_party  .candidate
+{
+    width: 50%;
+}
+.container2 .candidate_party  .party
+{
+    width: 50%;
+}
+.container2 .candidate_party  .candidate button,
+.container2 .candidate_party  .party button
+{
+    width: 13rem;
+    height: 2.5rem;
+    font-size: large;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.container2 .candidate_party  .party button
+{
+    border: 2px solid black;
+    background-color: white;
+    color: black;
+}
+
+/* ########################################## Inputs ########################s */
+.container2 .select_type_seat_number
+{
+    width: 100%;
+    margin-top: 3rem;
+    display: flex;
+}
+.container2 .select_type_seat_number  .select_type_conatianer
+{
+    width: 50%;
+}
+.container2 .select_type_seat_number  .type_seat_number_contaier
+{
+    width: 50%;
+}
+.container2 .select_type_seat_number  .select_type_conatianer select,
+.container2 .select_type_seat_number  .type_seat_number_contaier input
+{
+    width: 90%;
+    height: 1rem;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+}
+.container2 .select_type_seat_number  .select_type_conatianer select
+{
+    height: 2.2rem;
+    margin-top: 0.7rem;
+}
+.container2 .select_type_seat_number  .select_type_conatianer label,
+.container2 .select_type_seat_number  .type_seat_number_contaier label
+{
+    font-size:20px;
+    font-weight: bold;
+}
+/* ########################################### Table ############################## */
+
+.inner_container .table
+{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10rem;
+}
+.inner_container .table table
+{
+    width: 100%;
+    height: 20rem;
+}
+.inner_container .table table tr th
+{
+    border: 1px solid black;
+    font-size: larger;
+    margin: 10%;
+}
+/* ########################################### Sign Out #################### */
+.sign_out
+{
+    margin-top: 30rem;
+    font-size: medium;
+
+}
+

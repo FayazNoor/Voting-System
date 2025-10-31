@@ -1,0 +1,108 @@
+body{
+    margin:0;
+    padding: 0;
+}
+
+
+.parent_container
+{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+a
+{
+    text-decoration: none;
+    color: white;
+}
+/* #################################### Container 1 ################### */
+.container1
+{
+    width: 20%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.container1 h1,
+.container1 ul
+{
+    padding: 2rem;
+}
+.container1 ul li
+{
+    padding: 0.5rem;
+    font-size: large;
+}
+
+/* ################################################################## Container2 ##################### */
+.container2
+{
+
+    width: 80%;
+    display: flex;
+    
+}
+.container2 .inner_container
+{
+    padding:2rem;
+    width: 100%;
+}
+
+/* ########################################### form ############################## */
+
+.inner_container .form
+{
+    width: 100%;
+    height: 30rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10rem;
+}
+.inner_container .form .input
+{
+    width: 30%;
+    height: 50%;
+    padding: 2rem;
+    padding-right: 4rem;
+    background-color: black;
+    color: white;
+}
+.inner_container .form .input input
+{
+    width: 100%;
+    height: 0.5rem;
+    padding: 1rem;
+}
+.inner_container .form .input label
+{
+    font-size: 20px;
+}
+
+.inner_container .form .input .input_container1,
+.inner_container .form .input .input_container2
+{
+    padding-bottom:1rem;
+}
+.inner_container .form .input .input_container3 button
+{
+    height: 2rem;
+    width: 5rem;
+    border: none;
+    font-size:20px;
+    cursor: pointer;
+}
+.inner_container .form .input .input_container3
+{
+    display: flex;
+    justify-content: center;
+}
+/* ########################################### Sign Out #################### */
+.sign_out
+{
+    margin-top: 20rem;
+    font-size: medium;
+
+}
+

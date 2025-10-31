@@ -1,0 +1,82 @@
+body{
+    margin:0;
+    padding: 0;
+}
+.container
+{
+    width: 50%;
+    height: 100vh;
+    position: absolute;
+    right: 50%;
+    display: flex;
+    align-items: center;
+}
+.container h1{
+    margin: auto;
+    font-size: 50px;
+}
+.container2
+{
+    background-color: black;
+    color: white;
+    width: 50%;
+    height: 100vh;
+    position: absolute;
+    left: 50%;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    align-items: center;
+  
+}
+.inner_container_in_container2
+{
+    width: 50%;
+    height: 50%; 
+
+
+}
+.inner_container_in_container2 h1
+{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+}
+.inner_container_in_container2 a
+{
+    text-decoration: none;
+    color:white;
+    display: flex;
+    justify-content: center;
+}
+.email,
+.password,
+.login
+{
+    box-sizing: border-box;
+    width: 100%;
+    height: 3.5rem;
+    margin-bottom: 1rem;
+    font-size: large;
+}
+.email,
+.password
+{
+    padding: 1rem;
+}
+.login
+{
+    cursor: pointer;
+    border:2px solid rgb(255, 62, 62);
+    border-radius: 1rem;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(255, 62, 62);
+    
+   
+}
+.login:hover
+{
+    background-color: rgb(245, 25, 25);
+     border: 2px solid rgb(245, 25, 25);
+}
