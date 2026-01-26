@@ -218,13 +218,9 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 👥 Authors
 
-- **Fayaz Noor Afridi** - *Lead Developer* - [GitHub Profile](https://github.com/fayaznoorafridi)
+- **Fayaz Noor Afridi** - *Lead Developer* - [GitHub Profile](https://github.com/FayazNoor)
 
 ## 🙏 Acknowledgments
 
@@ -234,7 +230,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email fayaznoorafridi@example.com or create an issue in this repository.
+For support, email fayaz.noor.afridi@gmail.com or create an issue in this repository.
 
 ---
 
